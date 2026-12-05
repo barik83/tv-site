@@ -1,121 +1,144 @@
-# tv-site
-# 📺 TV Site
+# 📺 সুপার ফাস্ট IPTV
 
 ![Status](https://img.shields.io/badge/Status-Online-success)
 ![Platform](https://img.shields.io/badge/Platform-GitHub%20Pages-blue)
 ![Streaming](https://img.shields.io/badge/Streaming-Live-red)
 ![License](https://img.shields.io/badge/License-Free-green)
 
-## 🌟 About
+বাংলা ও আন্তর্জাতিক লাইভ টিভির একটি আধুনিক, দ্রুত ও মোবাইল-ফ্রেন্ডলি ওয়েব প্লেয়ার।
+একাধিক ক্যাটাগরি, সার্চ, পছন্দ, হিস্টোরি ও M3U ইম্পোর্ট — সব এক জায়গায়।
 
-TV Site হলো একটি সহজ ও দ্রুত IPTV Web Player যেখানে বাংলা ও আন্তর্জাতিক টিভি চ্যানেল একসাথে দেখা যায়।
-
-🔗 Live Website:
-https://barik83.github.io/tv-site/
+🔗 **লাইভ ওয়েবসাইট:** https://barik83.github.io/tv-site/
 
 ---
 
-## ✨ Features
+## ✨ ফিচার
 
-✅ Live TV Streaming
-
-✅ Mobile Friendly Design
-
-✅ Fast Loading
-
-✅ Multiple Categories
-
-✅ IPTV M3U Support
-
-✅ GitHub Pages Hosted
-
----
-
-## 📂 Categories
-
-| Category | Status |
-|-----------|---------|
-| 🇧🇩 Bangla TV | ✅ |
-| 📰 News | ✅ |
-| ⚽ Sports | ✅ |
-| 🎬 Movies | ✅ |
-| 👶 Kids | ✅ |
-| 🎵 Music | ✅ |
-| 📚 Documentary | ✅ |
-| 📻 Radio | ✅ |
+- **লাইভ স্ট্রিমিং** — HLS (hls.js) দিয়ে দ্রুত ও স্থিতিশীল প্লেব্যাক
+- **আধুনিক UI** — ডার্ক/লাইট থিম, সাইডবার, কার্ড গ্রিড, স্মুথ মোশন
+- **ক্যাটাগরি** — বাংলা, নিউজ, খেলা, সিনেমা, শিশু, মিউজিক, ভারত, আন্তর্জাতিক সহ ১৫+ ক্যাটাগরি
+- **সার্চ** — নাম বা ক্যাটাগরি দিয়ে ডিবাউন্সড সার্চ
+- **পছন্দ** — ⭐ যেকোনো চ্যানেল পছন্দে সংরক্ষণ (localStorage)
+- **হিস্টোরি** — সাম্প্রতিক দেখা চ্যানেলে দ্রুত ফিরে যাওয়া
+- **M3U ইম্পোর্ট** — লিংক বা টেক্সট থেকে নিজের প্লেলিস্ট যোগ করা
+- **প্লেয়ার** — কোয়ালিটি সিলেক্ট, PiP, ফুলস্ক্রিন, ভলিউম, অটো-রিকভারি
+- **কিবোর্ড শর্টকাট** — `Space` প্লে/পজ, `←/→` চ্যানেল বদল, `F` ফুলস্ক্রিন, `M` মিউট, `/` সার্চ
+- **PWA** — ইনস্টল ও অফলাইন শেল (সার্ভিস ওয়ার্কার)
+- **পারফরম্যান্স** — ধাপে ধাপে রেন্ডার (হাজারো চ্যানেলেও মসৃণ), ডিডুপ্লিকেশন, ক্যাশ
 
 ---
 
-## 🚀 Live Demo
+## 🚀 ডেমো
 
-### Open Website
-
-https://barik83.github.io/tv-site/
+**https://barik83.github.io/tv-site/**
 
 ---
 
-## 🖼 Preview
+## 🛠 প্রযুক্তি
 
-Add your screenshot here:
+| স্তর     | প্রযুক্তি                                        |
+| ------- | --------------------------------------------- |
+| মার্কআপ  | সিমান্টিক HTML5                                |
+| স্টাইল   | মডুলার CSS (ডিজাইন টোকেন, CSS কাস্টম প্রোপার্টি)  |
+| লজিক    | ভ্যানিলা JavaScript (নেটিভ ES মডিউল)           |
+| স্ট্রিমিং | [hls.js](https://github.com/video-dev/hls.js) |
+| ডেভ টুল  | Vite, ESLint, Prettier                        |
+| হোস্টিং  | GitHub Pages                                  |
 
-```html
-<img src="screenshot.jpg" width="100%">
+> লাইভ সাইটটি **বিল্ড ছাড়াই** `index.html` + `src/` থেকে চলে — তাই GitHub Pages-এ
+> সরাসরি ডেপ্লয় করা যায়। Vite ঐচ্ছিক ডেভেলপমেন্ট/প্রিভিউ টুল।
+
+---
+
+## 📂 প্রজেক্ট কাঠামো
+
+```
+tv-site/
+├── index.html               # এন্ট্রি — অ্যাপ শেল
+├── sw.js                    # সার্ভিস ওয়ার্কার (অফলাইন শেল)
+├── vite.config.js           # Vite কনফিগ (ঐচ্ছিক)
+├── channels/                # চ্যানেল প্লেলিস্ট (JSON)
+├── public/                  # ম্যানিফেস্ট, আইকন, ফেভিকন
+├── vendor/                  # hls.js (লোকাল কপি)
+└── src/
+    ├── main.js              # বুটস্ট্র্যাপ
+    ├── styles/              # tokens / base / layout / components
+    ├── core/                # কনফিগ, ইউটিল, স্টোর, স্টোরেজ, আইকন
+    ├── data/                # সোর্স, লোডার, M3U পার্সার
+    ├── player/              # HlsPlayer (hls.js র‍্যাপার)
+    └── ui/                  # হেডার, সাইডবার, প্লেয়ার, গ্রিড, মোডাল…
 ```
 
 ---
 
-## 🛠 Technologies
+## 💻 ডেভেলপমেন্ট
 
-- HTML5
-- CSS3
-- JavaScript
-- M3U IPTV Playlist
-- GitHub Pages
+```bash
+# ডিপেন্ডেন্সি ইনস্টল
+npm install
 
----
+# ডেভ সার্ভার (হট-রিলোড)
+npm run dev
 
-## 📱 Supported Devices
+# প্রোডাকশন বিল্ড → dist/
+npm run build
 
-- Android
-- iPhone
-- Windows
-- MacOS
-- Smart TV
-- Android TV
+# বিল্ড প্রিভিউ
+npm run preview
 
----
+# লিন্ট
+npm run lint
 
-## ⚠ Disclaimer
+# ফরম্যাট
+npm run format
 
-This repository does not host any video content.
-
-All streams belong to their respective owners.
-
-If any stream violates copyright, please contact the content owner.
+# স্মোক টেস্ট (jsdom)
+npm test
+```
 
 ---
 
-## 🤝 Contributing
+## 📊 ডেটা
 
-Suggestions and improvements are welcome.
+চ্যানেল তালিকা `channels/*.json` ফাইলে আছে। প্রতিটি ফাইল একটি ক্যাটাগরি নির্দেশ করে এবং
+`src/data/sources.js`-এ ম্যাপ করা হয়েছে। লোডার সব ফাইল একসাথে আনে, ডুপ্লিকেট URL
+বাদ দেয় এবং ক্যাটাগরি অনুযায়ী সাজায়।
 
-Fork the repository and create a pull request.
+| ফাইল                                                | ক্যাটাগরি                     |
+| --------------------------------------------------- | ---------------------------- |
+| `bangla.json`, `bangla-news.json`                   | 🇧🇩 বাংলা, 📰 বাংলা নিউজ      |
+| `sports.json`                                       | ⚽ খেলা                      |
+| `playlist_converted.json`                           | 🎭 হিন্দি মনোরঞ্জন             |
+| `movies.json`, `music.json`, `kids.json`            | 🎬 সিনেমা, 🎵 মিউজিক, 👶 শিশু |
+| `india.json`, `pakistan.json`                       | 🇮🇳 ভারত, 🇵🇰 পাকিস্তান         |
+| `international.json`, `international-news.json`     | 🌍 আন্তর্জাতিক                 |
+| `educational.json`, `religious.json`, `travel.json` | 📚 শিক্ষা, 🕌 ধর্ম, ✈️ ভ্রমণ    |
+| `bunoall.json`                                      | 🌐 বিশ্ব (মাস্টার ডেটাসেট)     |
+
+> `http://` স্ট্রিম ঠিকানা স্বয়ংক্রিয়ভাবে `https://`-এ রূপান্তরিত হয় (মিক্সড-কনটেন্ট এড়াতে)।
 
 ---
 
-## ⭐ Support
+## 📱 সাপোর্টেড ডিভাইস
 
-If you like this project:
-
-🌟 Star this repository
-
-🍴 Fork this repository
-
-📢 Share with others
+Android · iPhone · Windows · macOS · Smart TV · Android TV · আধুনিক ব্রাউজার
 
 ---
 
-## 👨‍💻 Developer
+## ⚠️ দায়িত্ব অস্বীকার
+
+এই রেপোতে কোনো ভিডিও কনটেন্ট হোস্ট করা হয় না। সব স্ট্রিম তাদের নিজ নিজ মালিকের।
+কোনো স্ট্রিম কপিরাইট লঙ্ঘন করলে সংশ্লিষ্ট কনটেন্ট মালিকের সাথে যোগাযোগ করুন।
+
+---
+
+## 🤝 অবদান
+
+পরামর্শ ও উন্নতি স্বাগতম। Fork করে Pull Request খুলুন।
+
+---
+
+## 👨‍💻 ডেভেলপার
 
 GitHub: https://github.com/barik83
 
