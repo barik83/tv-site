@@ -1,0 +1,97 @@
+/* ============================================================
+   Design Tokens — রঙ, টাইপোগ্রাফি, স্পেসিং, মোশন
+   ============================================================ */
+
+:root {
+  /* ---- টাইপোগ্রাফি ---- */
+  --font-latin: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-bengali: 'Noto Sans Bengali', 'Hind Siliguri', var(--font-latin);
+  --font-sans: var(--font-latin), var(--font-bengali), system-ui, sans-serif;
+
+  /* ---- ব্র্যান্ড ---- */
+  --accent: #00e676;
+  --accent-strong: #00c853;
+  --accent-soft: rgba(0, 230, 118, 0.14);
+  --accent-ink: #04140a;
+
+  /* ---- সারফেস (ডার্ক) ---- */
+  --bg-0: #06060d;
+  --bg-1: #0a0a16;
+  --bg-2: #10101d;
+  --bg-3: #171728;
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --surface-3: rgba(255, 255, 255, 0.1);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* ---- টেক্সট ---- */
+  --text-1: #f5f5fa;
+  --text-2: #b8b8ca;
+  --text-3: #7e7e96;
+  --text-invert: #06060d;
+
+  /* ---- স্ট্যাটাস ---- */
+  --danger: #ff5c6c;
+  --danger-soft: rgba(255, 92, 108, 0.14);
+  --warn: #ffb020;
+  --info: #4d9fff;
+
+  /* ---- স্পেসিং ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* ---- রেডিয়াস ---- */
+  --radius-1: 8px;
+  --radius-2: 12px;
+  --radius-3: 16px;
+  --radius-4: 22px;
+  --radius-pill: 999px;
+
+  /* ---- ছায়া ---- */
+  --shadow-1: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 10px 34px rgba(0, 0, 0, 0.5);
+  --shadow-3: 0 20px 60px rgba(0, 0, 0, 0.6);
+  --ring: 0 0 0 3px var(--accent-soft);
+
+  /* ---- লেআউট ---- */
+  --topbar-h: 62px;
+  --sidebar-w: 250px;
+  --bottomnav-h: 62px;
+  --content-max: 1400px;
+
+  /* ---- মোশন ---- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.22s;
+  --dur-slow: 0.38s;
+
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg-0: #eef1f6;
+  --bg-1: #ffffff;
+  --bg-2: #f5f7fb;
+  --bg-3: #e9edf5;
+  --surface: rgba(15, 23, 42, 0.04);
+  --surface-2: rgba(15, 23, 42, 0.07);
+  --surface-3: rgba(15, 23, 42, 0.12);
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.2);
+  --text-1: #0f172a;
+  --text-2: #475569;
+  --text-3: #94a3b8;
+  --text-invert: #ffffff;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(0, 168, 89, 0.14);
+  --shadow-1: 0 2px 10px rgba(15, 23, 42, 0.08);
+  --shadow-2: 0 10px 30px rgba(15, 23, 42, 0.12);
+  --shadow-3: 0 20px 50px rgba(15, 23, 42, 0.16);
+  color-scheme: light;
+}
